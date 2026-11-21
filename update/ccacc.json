@@ -2,9 +2,26 @@
   "format" : 1,
   "app" : "io.github.ccsuite:ccacc",
   "channels" : {
-    "beta" : "0.1.0-beta.8"
+    "beta" : "0.1.0-beta.9"
   },
   "releases" : [ {
+    "version" : "0.1.0-beta.9",
+    "released" : "2026-11-21T00:47:50Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "db1d759ca9e7496980824fab4644e9b3f1376a1d02294c52492137e92fb42391",
+        "urls" : [ "https://github.com/ccsuite/ccsuite/releases/download/v0.1.0-beta.9/ccacc.exe" ]
+      },
+      "macos-arm64" : {
+        "sha256" : "caca8d10cf10ba614678617fc564d3ac277c53ccf02bf46e76c274d1186ef305",
+        "urls" : [ "https://github.com/ccsuite/ccsuite/releases/download/v0.1.0-beta.9/ccacc-macos-arm64" ]
+      },
+      "macos-x86_64" : {
+        "sha256" : "33ae1acaf51c1589784daede9f132f1d8e994236496fbd49964197bef8b09a54",
+        "urls" : [ "https://github.com/ccsuite/ccsuite/releases/download/v0.1.0-beta.9/ccacc-macos-x86_64" ]
+      }
+    }
+  }, {
     "version" : "0.1.0-beta.8",
     "released" : "2026-11-20T06:08:27Z",
     "exe" : {
