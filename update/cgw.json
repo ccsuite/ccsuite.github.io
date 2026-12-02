@@ -2,9 +2,18 @@
   "format" : 1,
   "app" : "io.github.ccsuite:cgwebproxy",
   "channels" : {
-    "beta" : "0.1.0-beta.1"
+    "beta" : "0.1.0-beta.2"
   },
   "releases" : [ {
+    "version" : "0.1.0-beta.2",
+    "released" : "2026-12-02T07:10:38Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "4e7288990f4704fcd3fb7ef3bd4536c6d26b6fa9127dcb5bd3121372143b4131",
+        "urls" : [ "https://github.com/ccsuite/cgwebproxy/releases/download/v0.1.0-beta.2/cgw.exe" ]
+      }
+    }
+  }, {
     "version" : "0.1.0-beta.1",
     "released" : "2026-12-01T14:07:51Z",
     "exe" : {
